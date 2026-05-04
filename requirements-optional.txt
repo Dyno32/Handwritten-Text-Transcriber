@@ -1,0 +1,2 @@
+# Optional local LLM correction support. This can be slow/heavy to install.
+llama-cpp-python>=0.2.0

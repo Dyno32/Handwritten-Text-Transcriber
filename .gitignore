@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Environment and secrets
+.env
+.env.*
+
+# Outputs and temporary files
+outputs/*
+!outputs/.gitkeep
+*.log
+.DS_Store
+
+# Large model files - do not push checkpoints to GitHub by default
+models/*.pth
+models/*.pt
+models/*.bin
+models/*.safetensors
+models/*.gguf
+!models/.gitkeep
+!models/README.md
+
+# Local dataset - keep only folder placeholder and setup note
+# Put your training data inside data/, but do not commit it.
+data/*
+!data/.gitkeep
+!data/README.md
+
+# Other possible local dataset folders
+/datasets/
